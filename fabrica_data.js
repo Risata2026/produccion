@@ -23228,6 +23228,7701 @@ const FABRICA_DATA = {
       "c": "Risata Móvil",
       "p": "Semolin - bolsa x 25 kg",
       "q": 1.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Cheddar 1kg (84 fetas)",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Pesto x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Picante x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Jamon crudo x 600 grs",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 23.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Pasta Ajo x500g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa Clasica x 3kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Pesto x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Picante x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 90.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 8.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza Vegana x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 15.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pasta de Ajo x 1 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pesto verde x 300g",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Reduccion Hongos 1kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salame x 1kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa Clasica x 3kg",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Dip Berenjena x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Dip Pesto x unidad",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Dip Picante x unidad",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Jamon crudo x 600 grs",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masa Panino x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 30.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-01",
+      "d": 6,
+      "s": 44,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa Clasica x 3kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-03",
+      "d": 1,
+      "s": 45,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Almendrata x 6 unidades",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-03",
+      "d": 1,
+      "s": 45,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Masa Panino x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-03",
+      "d": 1,
+      "s": 45,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 22.0
+    },
+    {
+      "f": "2026-11-03",
+      "d": 1,
+      "s": 45,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-03",
+      "d": 1,
+      "s": 45,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-03",
+      "d": 1,
+      "s": 45,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Pasta Ajo x500g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-03",
+      "d": 1,
+      "s": 45,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Pesto verde x 300g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-03",
+      "d": 1,
+      "s": 45,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Provo cubos 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-03",
+      "d": 1,
+      "s": 45,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-03",
+      "d": 1,
+      "s": 45,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 50.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 9.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salame x 1kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa Clasica x 3kg",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Aceite Oliva x 5lt",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Pesto x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Picante x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 90.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 18.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pasta de Ajo x 1 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pesto verde x 300g",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa Clasica x 3kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Almendrata x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masa Panino x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 30.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Pasta Ajo x500g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Pesto verde x 300g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Reduccion Hongos 500 g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa Clasica x 3kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-04",
+      "d": 2,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-06",
+      "d": 4,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-06",
+      "d": 4,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Pesto x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-06",
+      "d": 4,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-06",
+      "d": 4,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 90.0
+    },
+    {
+      "f": "2026-11-06",
+      "d": 4,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-06",
+      "d": 4,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Miel picante x 1kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-06",
+      "d": 4,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 20.0
+    },
+    {
+      "f": "2026-11-06",
+      "d": 4,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-06",
+      "d": 4,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pasta de Ajo x 1 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-06",
+      "d": 4,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-06",
+      "d": 4,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pesto verde x 300g",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-06",
+      "d": 4,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-06",
+      "d": 4,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Gorgonzola x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Miel picante x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Nueces x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Provo cubos 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Dip Berenjena x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Dip Pesto x unidad",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Gorgonzola x 500gr",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 45.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Muzza Vegana x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 13.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Panceta x 1.5 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Pasta Ajo x500g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Peperoni x 1 KG",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Pesto verde x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Reduccion Hongos 500 g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa - cont.x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa Clasica x 3kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-07",
+      "d": 5,
+      "s": 45,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Pesto x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Picante x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Jamon crudo x 600 grs",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 34.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Muzza Vegana x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Pasta Ajo x500g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Pesto verde x 300g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Reduccion Hongos 500 g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa Clasica x 3kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Aceite Oliva x 5lt",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Pesto x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Picante x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 90.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Miel picante x 1kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza Vegana x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 20.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-08",
+      "d": 6,
+      "s": 45,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa Clasica x 3kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-10",
+      "d": 1,
+      "s": 46,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Albahaca x 50gr",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-10",
+      "d": 1,
+      "s": 46,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Gorgonzola x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-10",
+      "d": 1,
+      "s": 46,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Harina de Almendra x 5 kg",
+      "q": 0.25
+    },
+    {
+      "f": "2026-11-10",
+      "d": 1,
+      "s": 46,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Masa Panino x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-10",
+      "d": 1,
+      "s": 46,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 13.0
+    },
+    {
+      "f": "2026-11-10",
+      "d": 1,
+      "s": 46,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-10",
+      "d": 1,
+      "s": 46,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Provo cubos 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-10",
+      "d": 1,
+      "s": 46,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-10",
+      "d": 1,
+      "s": 46,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 8.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 8.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Pesto x unidad",
+      "q": 8.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Picante x unidad",
+      "q": 18.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 76.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Pasta Ajo x500g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Pesto verde x 300g",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Pesto x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 40.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pesto verde x 300g",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa Clasica x 3kg",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-11",
+      "d": 2,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-12",
+      "d": 3,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Almendrata x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-12",
+      "d": 3,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 40.0
+    },
+    {
+      "f": "2026-11-12",
+      "d": 3,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-12",
+      "d": 3,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Miel picante x 1kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-12",
+      "d": 3,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Muzza Vegana x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-12",
+      "d": 3,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-12",
+      "d": 3,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Pasta Ajo x500g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-12",
+      "d": 3,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-12",
+      "d": 3,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-12",
+      "d": 3,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Reduccion Hongos 500 g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-12",
+      "d": 3,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa - cont.x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-12",
+      "d": 3,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa Clasica x 3kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-12",
+      "d": 3,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Aceite Oliva x 5lt",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 30.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 60.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Miel picante x 1kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pesto verde x 300g",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salame x 1kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - 3kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa Clasica x 3kg",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-13",
+      "d": 4,
+      "s": 46,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Pesto x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Picante x unidad",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Miel picante x 1kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Muzza Vegana x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Pasta Ajo x500g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Reduccion Hongos 1kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salame x 1kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa Clasica x 3kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Gorgonzola x 500gr",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masa Panino x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 30.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Miel picante x 1kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-15",
+      "d": 6,
+      "s": 46,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa Clasica x 3kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-16",
+      "d": 0,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Pesto x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-16",
+      "d": 0,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-16",
+      "d": 0,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-16",
+      "d": 0,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-16",
+      "d": 0,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 70.0
+    },
+    {
+      "f": "2026-11-16",
+      "d": 0,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-16",
+      "d": 0,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-16",
+      "d": 0,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 20.0
+    },
+    {
+      "f": "2026-11-16",
+      "d": 0,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-16",
+      "d": 0,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pasta de Ajo x 1 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-16",
+      "d": 0,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-16",
+      "d": 0,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-16",
+      "d": 0,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-16",
+      "d": 0,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Reduccion Hongos 1kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-16",
+      "d": 0,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Reduccion Hongos 1kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-16",
+      "d": 0,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-16",
+      "d": 0,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa Clasica x 3kg",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-16",
+      "d": 0,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-16",
+      "d": 0,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Albahaca x 50gr",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Masa Panino x 6 unidades",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Pesto verde x 300g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Salame x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Sardo x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Albahaca x 50gr",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Gorgonzola x 500gr",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 33.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Panceta x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Provolone x 500gr",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Salsa - 3kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Sardo x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-17",
+      "d": 1,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Semolin - bolsa x 25 kg",
+      "q": 0.1
+    },
+    {
+      "f": "2026-11-18",
+      "d": 2,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-18",
+      "d": 2,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Miel picante x 1kg aprox.",
+      "q": 0.75
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Jamon crudo x 600 grs",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 52.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 9.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Pasta Ajo x500g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Pesto verde x 300g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Reduccion Hongos 500 g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa Clasica x 3kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Almendrata x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Dip Berenjena x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Dip Pesto x unidad",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Dip Picante x unidad",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 30.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Reduccion Hongos 500 g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa Clasica x 3kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-19",
+      "d": 3,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Picante x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 90.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Miel picante x 1kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza Vegana x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pasta de Ajo x 1 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pesto verde x 300g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salame x 1kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa Clasica x 3kg",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-20",
+      "d": 4,
+      "s": 47,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Picante x unidad",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 20.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Pasta Ajo x500g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa Clasica x 3kg",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Almendrata x 6 unidades",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Dip Berenjena x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Gorgonzola x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 15.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 11.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 13.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Albahaca x 50gr",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Gorgonzola x 500gr",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Gorgonzola x 500gr",
+      "q": 0.25
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 22.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Provolone x 500gr",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Salsa - 3kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Sardo x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-22",
+      "d": 6,
+      "s": 47,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Semolin - bolsa x 25 kg",
+      "q": 0.1
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Pesto x unidad",
+      "q": 15.0
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Picante x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Jamon crudo x 600 grs",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 70.0
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Miel picante x 1kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza Vegana x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 16.0
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pasta de Ajo x 1 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa Clasica x 3kg",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-23",
+      "d": 0,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-24",
+      "d": 1,
+      "s": 48,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Albahaca x 50gr",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-24",
+      "d": 1,
+      "s": 48,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Masa Panino x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-24",
+      "d": 1,
+      "s": 48,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-24",
+      "d": 1,
+      "s": 48,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-24",
+      "d": 1,
+      "s": 48,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Provo cubos 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-24",
+      "d": 1,
+      "s": 48,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pesto verde x 300g",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Reduccion Hongos 500 g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Almendrata x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Dip Berenjena x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Gorgonzola x 500gr",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masa Panino x 6 unidades",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 20.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Pasta Ajo x500g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Pesto verde x 300g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Reduccion Hongos 500 g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa Clasica x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-25",
+      "d": 2,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Picante x unidad",
+      "q": 8.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 30.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 8.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Muzza Vegana x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Pesto verde x 300g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salame x 1kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa Clasica x 3kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-26",
+      "d": 3,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-27",
+      "d": 4,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Aceite Oliva x 5lt",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-27",
+      "d": 4,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-27",
+      "d": 4,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-27",
+      "d": 4,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-27",
+      "d": 4,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-27",
+      "d": 4,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 60.0
+    },
+    {
+      "f": "2026-11-27",
+      "d": 4,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-27",
+      "d": 4,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Miel picante x 1kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-27",
+      "d": 4,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza Vegana x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-27",
+      "d": 4,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-27",
+      "d": 4,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pasta de Ajo x 1 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-27",
+      "d": 4,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-27",
+      "d": 4,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pesto verde x 300g",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-27",
+      "d": 4,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-27",
+      "d": 4,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salame x 1kg",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-27",
+      "d": 4,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-27",
+      "d": 4,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa Clasica x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-27",
+      "d": 4,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 8.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 8.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Pesto x unidad",
+      "q": 8.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Picante x unidad",
+      "q": 8.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 48.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 7.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Pasta Ajo x500g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Pesto verde x 300g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Reduccion Hongos 1kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa Clasica x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Cheddar 1kg (84 fetas)",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 6.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Pesto x unidad",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Picante x unidad",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 20.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza Vegana x 1.5 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pasta de Ajo x 1 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Reduccion Hongos 1kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa Clasica x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Almendrata x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Jamon crudo x 600 grs",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masa Panino x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 10.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 15.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Miel picante x 1kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 3.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salame x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa Clasica x 3kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-29",
+      "d": 6,
+      "s": 48,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-30",
+      "d": 0,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-30",
+      "d": 0,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-30",
+      "d": 0,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 45.0
+    },
+    {
+      "f": "2026-11-30",
+      "d": 0,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-11-30",
+      "d": 0,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 15.0
+    },
+    {
+      "f": "2026-11-30",
+      "d": 0,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-30",
+      "d": 0,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-30",
+      "d": 0,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-30",
+      "d": 0,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salame x 1kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-11-30",
+      "d": 0,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 4.0
+    },
+    {
+      "f": "2026-11-30",
+      "d": 0,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa Clasica x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-11-30",
+      "d": 0,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-01",
+      "d": 1,
+      "s": 49,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Gorgonzola x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-01",
+      "d": 1,
+      "s": 49,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Gorgonzola x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-01",
+      "d": 1,
+      "s": 49,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Jamon Cocido x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-01",
+      "d": 1,
+      "s": 49,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Masa Panino x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-01",
+      "d": 1,
+      "s": 49,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 20.0
+    },
+    {
+      "f": "2026-12-01",
+      "d": 1,
+      "s": 49,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 9.0
+    },
+    {
+      "f": "2026-12-01",
+      "d": 1,
+      "s": 49,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-01",
+      "d": 1,
+      "s": 49,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 0.5
+    },
+    {
+      "f": "2026-12-01",
+      "d": 1,
+      "s": 49,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-01",
+      "d": 1,
+      "s": 49,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-01",
+      "d": 1,
+      "s": 49,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Salame x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-01",
+      "d": 1,
+      "s": 49,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Salsa - 3kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-01",
+      "d": 1,
+      "s": 49,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-01",
+      "d": 1,
+      "s": 49,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Sardo x 500gr",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-01",
+      "d": 1,
+      "s": 49,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Sardo x 500gr",
+      "q": 0.5
+    },
+    {
+      "f": "2026-12-02",
+      "d": 2,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-12-02",
+      "d": 2,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-02",
+      "d": 2,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Jamon crudo x 600 grs",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-02",
+      "d": 2,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 20.0
+    },
+    {
+      "f": "2026-12-02",
+      "d": 2,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 5.0
+    },
+    {
+      "f": "2026-12-02",
+      "d": 2,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pesto verde x 300g",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-02",
+      "d": 2,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Reduccion Hongos 500 g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-02",
+      "d": 2,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-02",
+      "d": 2,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Dip Pesto x unidad",
+      "q": 6.0
+    },
+    {
+      "f": "2026-12-02",
+      "d": 2,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Dip Picante x unidad",
+      "q": 6.0
+    },
+    {
+      "f": "2026-12-02",
+      "d": 2,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-02",
+      "d": 2,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 35.0
+    },
+    {
+      "f": "2026-12-02",
+      "d": 2,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 8.0
+    },
+    {
+      "f": "2026-12-02",
+      "d": 2,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-02",
+      "d": 2,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Pasta Ajo x500g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-02",
+      "d": 2,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-02",
+      "d": 2,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa Clasica x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-03",
+      "d": 3,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-03",
+      "d": 3,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-03",
+      "d": 3,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-03",
+      "d": 3,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Jamon crudo x 600 grs",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-03",
+      "d": 3,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 45.0
+    },
+    {
+      "f": "2026-12-03",
+      "d": 3,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-03",
+      "d": 3,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Muzza Vegana x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-03",
+      "d": 3,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 7.0
+    },
+    {
+      "f": "2026-12-03",
+      "d": 3,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-03",
+      "d": 3,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Pasta Ajo x500g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-03",
+      "d": 3,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-03",
+      "d": 3,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-03",
+      "d": 3,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Reduccion Hongos 500 g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-03",
+      "d": 3,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-03",
+      "d": 3,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa Clasica x 3kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-03",
+      "d": 3,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa Clasica x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 7.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 12.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 12.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Pesto x unidad",
+      "q": 8.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Picante x unidad",
+      "q": 8.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 3.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 7.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 75.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 10.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Miel picante x 1kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza Vegana x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 3.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 5.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pasta Ajo x500g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pesto verde x 300g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 3.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Reduccion Hongos 500 g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salame x 1kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa Clasica x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa Clasica x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-04",
+      "d": 4,
+      "s": 49,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-05",
+      "d": 5,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-12-05",
+      "d": 5,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-05",
+      "d": 5,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-12-05",
+      "d": 5,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 35.0
+    },
+    {
+      "f": "2026-12-05",
+      "d": 5,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-12-05",
+      "d": 5,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 6.0
+    },
+    {
+      "f": "2026-12-05",
+      "d": 5,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-05",
+      "d": 5,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Pasta de Ajo x 1 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-05",
+      "d": 5,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-05",
+      "d": 5,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-05",
+      "d": 5,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Reduccion Hongos 500 g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-05",
+      "d": 5,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salame x 1kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-05",
+      "d": 5,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-05",
+      "d": 5,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa Clasica x 3kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-05",
+      "d": 5,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa Clasica x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-05",
+      "d": 5,
+      "s": 49,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-06",
+      "d": 6,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Almendrata x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-12-06",
+      "d": 6,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Gorgonzola x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-06",
+      "d": 6,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-06",
+      "d": 6,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masa Panino x 6 unidades",
+      "q": 4.0
+    },
+    {
+      "f": "2026-12-06",
+      "d": 6,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 40.0
+    },
+    {
+      "f": "2026-12-06",
+      "d": 6,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 10.0
+    },
+    {
+      "f": "2026-12-06",
+      "d": 6,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 10.0
+    },
+    {
+      "f": "2026-12-06",
+      "d": 6,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-06",
+      "d": 6,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-06",
+      "d": 6,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Pesto verde x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-06",
+      "d": 6,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-06",
+      "d": 6,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-06",
+      "d": 6,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa Clasica x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-06",
+      "d": 6,
+      "s": 49,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 8.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 8.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Pesto x unidad",
+      "q": 4.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Picante x unidad",
+      "q": 5.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 85.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Miel picante x 1kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 20.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pasta Ajo x500g",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 3.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pesto verde x 300g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Reduccion Hongos 500 g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa Clasica x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Albahaca x 50gr",
+      "q": 4.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Gorgonzola x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 41.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 4.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 3.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Salsa - 3kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Salsa x Kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-07",
+      "d": 0,
+      "s": 50,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 0.5
+    },
+    {
+      "f": "2026-12-08",
+      "d": 1,
+      "s": 50,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Albahaca x 50gr",
+      "q": 4.0
+    },
+    {
+      "f": "2026-12-08",
+      "d": 1,
+      "s": 50,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Almendrata x 6 unidades",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-08",
+      "d": 1,
+      "s": 50,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Gorgonzola x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-08",
+      "d": 1,
+      "s": 50,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-08",
+      "d": 1,
+      "s": 50,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Masa Panino x 6 unidades",
+      "q": 6.0
+    },
+    {
+      "f": "2026-12-08",
+      "d": 1,
+      "s": 50,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 25.0
+    },
+    {
+      "f": "2026-12-08",
+      "d": 1,
+      "s": 50,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 6.0
+    },
+    {
+      "f": "2026-12-08",
+      "d": 1,
+      "s": 50,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Nueces x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-08",
+      "d": 1,
+      "s": 50,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-08",
+      "d": 1,
+      "s": 50,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Pasta Ajo x500g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-08",
+      "d": 1,
+      "s": 50,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Pesto verde x 300g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-08",
+      "d": 1,
+      "s": 50,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Provo cubos 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-08",
+      "d": 1,
+      "s": 50,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-08",
+      "d": 1,
+      "s": 50,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-08",
+      "d": 1,
+      "s": 50,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-08",
+      "d": 1,
+      "s": 50,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Sardo x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-09",
+      "d": 2,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-12-09",
+      "d": 2,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-09",
+      "d": 2,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-12-09",
+      "d": 2,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 72.0
+    },
+    {
+      "f": "2026-12-09",
+      "d": 2,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-12-09",
+      "d": 2,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 7.0
+    },
+    {
+      "f": "2026-12-09",
+      "d": 2,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-09",
+      "d": 2,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-09",
+      "d": 2,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 5.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 5.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Pesto x unidad",
+      "q": 5.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Dip Picante x unidad",
+      "q": 8.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 52.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Muzza Vegana x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 9.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Pesto verde x 300g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa Clasica x 3kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa Clasica x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Almendrata x 6 unidades",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Dip Berenjena x unidad",
+      "q": 6.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 4.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Dip Pesto x unidad",
+      "q": 6.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Gorgonzola x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masa Panino x 6 unidades",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 50.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Muzza Vegana x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 7.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Pasta Ajo x500g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Reduccion Hongos 500 g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salame x 1kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa - cont.x 7kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa Clasica x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Miel picante x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-10",
+      "d": 3,
+      "s": 50,
+      "a": 2026,
+      "c": "Risata Móvil",
+      "p": "Nueces x 500gr",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Aceite Oliva x 5lt",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 12.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 12.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 12.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Pesto x unidad",
+      "q": 12.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Pesto x unidad",
+      "q": 12.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Picante x unidad",
+      "q": 12.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 4.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 25.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 4.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Miel picante x 1kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza Vegana x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 12.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pasta Ajo x500g",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pesto verde x 300g",
+      "q": 6.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Reduccion Hongos 500 g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 3.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa Clasica x 7kg",
+      "q": 3.0
+    },
+    {
+      "f": "2026-12-11",
+      "d": 4,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Jamon crudo x 600 grs",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 28.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Miel picante x 1kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Muzza Vegana x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 8.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Pasta de Ajo x 1 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Reduccion Hongos 500 g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salame x 1kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa - 3kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Salsa Clasica x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Alta Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Almendrata x 6 unidades",
+      "q": 3.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Berenjena x unidad",
+      "q": 15.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Hummus de garbanzo x unidad",
+      "q": 15.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Pesto x unidad",
+      "q": 15.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Dip Picante x unidad",
+      "q": 15.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Gorgonzola x 500gr",
+      "q": 4.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masa Panino x 6 unidades",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 75.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 20.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Masas La Grosa - contenedor x 3 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Miel picante x 1kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza Vegana x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 18.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Panceta x 1.5 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pasta Ajo x500g",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pasta de Ajo x 1 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Pesto verde x 300g",
+      "q": 3.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Provo en hebras x 2 kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Reduccion Hongos 1kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salame x 1kg",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa - cont.x 7kg",
+      "q": 4.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Salsa Clasica x 7kg",
+      "q": 3.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Nueva Córdoba",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 2.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 20.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 6.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-13",
+      "d": 6,
+      "s": 50,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-14",
+      "d": 0,
+      "s": 51,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Gorgonzola x 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-14",
+      "d": 0,
+      "s": 51,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-14",
+      "d": 0,
+      "s": 51,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Muzza Vegana x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-14",
+      "d": 0,
+      "s": 51,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Peperoni x 1 KG",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-14",
+      "d": 0,
+      "s": 51,
+      "a": 2026,
+      "c": "Poeta",
+      "p": "Salame x 1kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-15",
+      "d": 1,
+      "s": 51,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Albahaca x 50gr",
+      "q": 4.0
+    },
+    {
+      "f": "2026-12-15",
+      "d": 1,
+      "s": 51,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Almendrata x 6 unidades",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-15",
+      "d": 1,
+      "s": 51,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Jamon Cocido x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-15",
+      "d": 1,
+      "s": 51,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Masa Panino x 6 unidades",
+      "q": 5.0
+    },
+    {
+      "f": "2026-12-15",
+      "d": 1,
+      "s": 51,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Masas - contenedor x 6 unidades",
+      "q": 25.0
+    },
+    {
+      "f": "2026-12-15",
+      "d": 1,
+      "s": 51,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Muzza x 4 kg aprox.",
+      "q": 5.0
+    },
+    {
+      "f": "2026-12-15",
+      "d": 1,
+      "s": 51,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Panceta x 1.5 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-15",
+      "d": 1,
+      "s": 51,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Provo cubos 500gr",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-15",
+      "d": 1,
+      "s": 51,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Provo en hebras x 2 kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-15",
+      "d": 1,
+      "s": 51,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Salsa - cont.x 7kg",
+      "q": 1.0
+    },
+    {
+      "f": "2026-12-15",
+      "d": 1,
+      "s": 51,
+      "a": 2026,
+      "c": "Campa",
+      "p": "Sardo x 2 kg aprox.",
+      "q": 1.0
     }
   ],
   "grupos": {
@@ -23347,6 +31042,7 @@ const FABRICA_DATA = {
     "Salsa - 3kg",
     "Salsa - cont.x 7kg",
     "Salsa Clasica x 3kg",
+    "Salsa Clasica x 7kg",
     "Salsa Di Zucca x1kg",
     "Salsa x Kg",
     "Sardo x 2 kg aprox.",
@@ -23488,6 +31184,44 @@ const FABRICA_DATA = {
     "2026-10-27",
     "2026-10-28",
     "2026-10-29",
-    "2026-10-31"
+    "2026-10-31",
+    "2026-11-01",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-06",
+    "2026-11-07",
+    "2026-11-08",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15"
   ]
 };
